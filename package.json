@@ -1,5 +1,5 @@
 {
-  "name": "explorador_peliculas_react",
+  "name": "popcorn",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -12,8 +12,7 @@
   "dependencies": {
     "axios": "^1.7.7",
     "react": "^19.3.0-canary-561ee24d-20251101",
-    "react-dom": "^19.3.0-canary-561ee24d-20251101",
-    "react-router-dom": "^6.28.0"
+    "react-dom": "^19.3.0-canary-561ee24d-20251101"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
